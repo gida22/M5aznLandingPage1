@@ -1,0 +1,217 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Tajawal", sans-serif;
+}
+
+body {
+  background: #fdfdfd;
+  direction: rtl;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+  max-width: 1100px;
+  height: auto;
+  border-radius: 10px;
+  overflow: hidden;
+  background: none;
+  align-items: stretch;
+}
+
+.left-section {
+  flex: 1.2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.left-section img {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  object-fit: contain;
+  margin-top: 40px;
+}
+
+.right-section {
+  flex: 1;
+  padding: 40px 30px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.logos {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.logo-m5azn {
+  width: 80px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.logo-raed {
+  width: 80px;
+  height: 38px;
+  object-fit: contain;
+}
+
+.lang-btn {
+  background: #fbba16;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.lang-btn:hover {
+  background: #dca812;
+}
+
+
+
+
+.initiative-description {
+  color: #353535;
+  font-weight: 460;
+  font-size: 16px;
+  line-height: 1.6;
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 25px;
+}
+
+/* ===== الفورم ===== */
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form h1 {
+  color: #fbba16;
+  font-size: 24px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: 900;
+}
+
+.form input {
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border: 1.5px solid #9f9f9f;
+  border-radius: 8px;
+  font-size: 16px;
+  text-align: right;
+  transition: border-color 0.3s ease;
+}
+
+.form input:focus {
+  outline: none;
+  border-color: #fbba16;
+}
+
+
+.submit-btn {
+  background-color: #fbba16;
+  color: rgb(45, 45, 45);
+  border: none;
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 18px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #e9c25e;
+}
+
+/* ===== الاستجابة (Responsive) ===== */
+@media (max-width: 992px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .right-section {
+    order: 1; 
+    width: 100%;
+    padding: 25px;
+  }
+
+  .left-section {
+    order: 2; 
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+
+  .left-section img {
+    max-width: 80%;
+    margin-top: 20px;
+  }
+
+  .header {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .logos {
+    gap: 10px;
+  }
+
+  .logo-m5azn,
+  .logo-raed {
+    width: 65px;
+    height: auto;
+  }
+
+  .lang-btn {
+    padding: 6px 14px;
+    font-size: 14px;
+  }
+
+  .initiative-description {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .form h1 {
+    font-size: 20px;
+  }
+
+  .form input {
+    font-size: 14px;
+  }
+
+  .submit-btn {
+    font-size: 16px;
+    padding: 12px;
+  }
+}
